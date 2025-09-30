@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header .container{
+    background-color: black;
+    padding-bottom: 50px;
+    padding-top: 50px;
+    float: left;
+    width: 100%;
+}
+
+header .container h1{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: orange;
+    text-shadow: 2px 2px 2px white;
+    margin-left: 50px;
+}
+
+header .container #highlight{
+    color: aliceblue;
+    text-shadow: 2px 2px 2px orange;
+}
+
+section .container{
+    max-height: 400px;
+}
+
+section .container img{
+    width: 100%;
+}
+
+section .container2{
+    background-color: black;
+    padding-bottom: 100px;
+    padding-top: 100px;
+    margin-left: 50px;
+    margin-right: 50px;
+    text-align: center;
+    position: relative;
+    top: 200px;
+}
+
+section .container2 h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 4.5rem;
+    color: orange;
+    text-shadow: 3px 3px 2px white;
+}
+
+section .container2 p{
+    color: white;
+    font-size: 1.8rem;
+    margin-top: 50px;
+}
+
+section .container2 #highlight{
+    color: orange;
+    font-weight: bold;
+}
+
+@media(max-width: 768px){
+    
+    header .container h1{
+        font-size: 2.3rem;
+        padding: 10px;
+        margin-left: 20px;
+    }
+
+    section .container{
+        max-height: 100px;
+    }
+
+    section .container img{
+        max-width: 100%;
+    } 
+
+    section .container2{
+        max-height: 100px;
+        padding-top: 20px;
+        padding-bottom: 120px;
+        margin-left: 10px;
+        margin-right: 10px;
+        margin-top: 180px;
+    }
+
+    section .container2 h1{
+        font-size: 2.8rem;
+    }
+
+    section .container2 p{
+        font-size: 1.3rem;
+        margin-top: 20px;
+        margin-right: 40px;
+        margin-left: 40px;
+    }
+}
+
+@media(max-width: 520px) and (min-width: 320px){
+
+    header .container{
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    header .container h1{
+        font-size: 1.3rem;
+        float: none;
+        text-align: center;
+        margin: 0;
+    }
+
+    section .container2{
+        margin-top: -50px;
+        padding-bottom: 70px;
+    }
+
+    section .container2 h1{
+        font-size: 2.3rem;
+    }
+
+    section .container2 p{
+        font-size: 1rem;
+    }
+
+}
+
+@media(max-width: 378px){
+
+    section .container2{
+        margin-top: -60px;
+    }
+
+    section .container2 h1{
+        font-size: 2rem;
+    }
+
+    section .container2 p{
+        font-size: 0.8rem;
+    }
+}
